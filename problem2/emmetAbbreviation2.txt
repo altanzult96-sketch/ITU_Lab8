@@ -1,0 +1,8 @@
+Бодлого 2:
+!
+h2{Чоно туулайг гүйцэх хугацааг тооцоолох}
+button[onclick="calculateCatchTime()"]{Тооцоолох}
+script[src=wolf-rabbit-catch-time.js]
+
+Үүнийг бас + ашиглан бичиж болно:
+h2{Чоно туулайг гүйцэх хугацааг тооцоолох}+button[onclick="calculateCatchTime()"]{Тооцоолох}+script[src=wolf-rabbit-catch-time.js]
