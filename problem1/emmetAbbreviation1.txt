@@ -1,0 +1,11 @@
+Бодлого 1:
+!
+h2{Цифрүүдийн нийлбэр палиндром эсэхийг шалгах}
+// label[for=inputNumber]{Сөрөг биш бүхэл тоо оруулна уу:}
+// input[type=number]#inputNumber
+button[onclick="checkSumPalindrome()"]{Шалгах}
+// p#result
+script[src=digit-sum-palindrome.js]
+
+Үүнийг бас + ашиглан бичиж болно:
+h2{Цифрүүдийн нийлбэр палиндром эсэхийг шалгах}+label[for=inputNumber]{Сөрөг биш бүхэл тоо оруулна уу:}+input[type=number]#inputNumber+button[onclick="checkSumPalindrome()"]{Шалгах}+p#result+script[src=digit-sum-palindrome.js]
