@@ -1,0 +1,8 @@
+Бодлого 3:
+!
+h2{Байрны тоотоор байршлыг тодорхойлох}
+button[onclick="calculateApartmentLocation()"]{Тодорхойлох}
+script[src=apartment-location.js]
+
+Үүнийг бас + ашиглан бичиж болно:
+h2{Байрны тоотоор байршлыг тодорхойлох}+button[onclick="calculateApartmentLocation()"]{Тодорхойлох}+script[src=apartment-location.js]
